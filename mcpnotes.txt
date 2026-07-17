@@ -1,0 +1,3 @@
+Sandeep is learning to build MCP server
+Sandeep just built and successfully tested a note taking MCP server
+He wants to build a new MCP server which actually connects to external API
